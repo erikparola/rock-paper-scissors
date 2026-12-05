@@ -30,7 +30,11 @@ function getHumanChoice () {
 }
 
 
-let humanScore = 0;
+
+
+
+ function playGame (){
+    let humanScore = 0;
 let computerScore = 0;
 
 function playRound (humanChoice, computerChoice){
@@ -56,9 +60,30 @@ function playRound (humanChoice, computerChoice){
         computerScore++
     }
 }
- let humanSelection = getHumanChoice();
- let computerSelection = getComputerChoice();
+    
+    for(let i = 0; i < 5; i++ ){
+    let humanSelection = getHumanChoice();
+    let computerSelection = getComputerChoice();
 
- console.log(`You chose: ${humanSelection}`)
- console.log(`Computer chose: ${computerSelection}`)
- playRound(humanSelection, computerSelection)
+    console.log(`You chose: ${humanSelection}`)
+    console.log(`Computer chose: ${computerSelection}`)
+    playRound(humanSelection, computerSelection)
+    }
+ 
+console.log(computerScore)
+console.log(humanScore)
+
+if (computerScore > humanScore) {
+    console.log("You lost the game!")}
+    else if (humanScore > computerScore){
+        console.log("You won the game!")
+    }
+    else {
+        console.log ("The game is a tie!")
+    }
+}
+
+
+
+ playGame()
+
